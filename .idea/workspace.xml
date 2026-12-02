@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d85e472b-93cc-48fc-b9fa-3d10c70938bb" name="Changes" comment="Starter code for the other calsses (Copied and mmodified from Agent.java)" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;KA08-droid&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/KA08-droid/w2066559-Coursework.git&quot;,
+    &quot;accountId&quot;: &quot;ae9d4f66-3b19-4448-895d-aa466ba2e4ee&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000063317607135" />
+      <entry key="MS500" value="1.1144636462445907" />
+      <entry key="S2" value="2.2840112628400613" />
+      <entry key="S5" value="4.576398302172433" />
+      <entry key="S10" value="8.02137574905898" />
+      <entry key="S30" value="15.38204015943037" />
+      <entry key="S60" value="19.043381134727785" />
+      <entry key="M2" value="21.50019600661808" />
+      <entry key="M5" value="24.320466500764905" />
+      <entry key="M10" value="27.876338569052123" />
+      <entry key="M15" value="30.34245757435287" />
+      <entry key="M30" value="34.12154482547323" />
+      <entry key="H1" value="36.733145866645664" />
+      <entry key="H2" value="38.27470316844367" />
+      <entry key="H4" value="39.11300369440083" />
+      <entry key="D1" value="39.84866156662773" />
+      <entry key="W1" value="39.97829270308261" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="8.06488827719836E-105" />
+      <entry key="S5" value="2.86640557348905E-42" />
+      <entry key="S10" value="2.489432951998938E-21" />
+      <entry key="S30" value="3.2620297510367857E-7" />
+      <entry key="S60" value="0.0013745484795618587" />
+      <entry key="M2" value="0.09838882732893105" />
+      <entry key="M5" value="1.3491461892935794" />
+      <entry key="M10" value="3.272080742231277" />
+      <entry key="M15" value="4.403885762578235" />
+      <entry key="M30" value="5.932703301631776" />
+      <entry key="H1" value="6.888389312709408" />
+      <entry key="H2" value="7.42318527307793" />
+      <entry key="H4" value="7.706137315378025" />
+      <entry key="D1" value="7.95024732621479" />
+      <entry key="W1" value="7.99287324427328" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9526380034771896" />
+      <entry key="MS500" value="1.0240486138998768" />
+      <entry key="S2" value="2.048768726657686" />
+      <entry key="S5" value="4.417922770200037" />
+      <entry key="S10" value="7.925537674811192" />
+      <entry key="S30" value="15.34474592282085" />
+      <entry key="S60" value="19.02515948719087" />
+      <entry key="M2" value="21.587514951287385" />
+      <entry key="M5" value="25.65925729046385" />
+      <entry key="M10" value="31.138360201195322" />
+      <entry key="M15" value="34.73764973392957" />
+      <entry key="M30" value="40.0485277176351" />
+      <entry key="H1" value="43.618237886651684" />
+      <entry key="H2" value="45.69611633202061" />
+      <entry key="H4" value="46.81822213344718" />
+      <entry key="D1" value="47.79875101302681" />
+      <entry key="W1" value="47.971143274818324" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MbMqmxiBC9BENCt5T10YvFR6hA" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "<unknown>",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.externalDependencies"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10315.125" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10315.125" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d85e472b-93cc-48fc-b9fa-3d10c70938bb" name="Changes" comment="" />
+      <created>1795615007785</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795615007785</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="creating the additional classes" />
+    <MESSAGE value="Starter code for the other calsses (Copied and mmodified from Agent.java)" />
+    <option name="LAST_COMMIT_MESSAGE" value="Starter code for the other calsses (Copied and mmodified from Agent.java)" />
+  </component>
+</project>
