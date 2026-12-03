@@ -1,4 +1,4 @@
-package com.example.itsupportdesk.model;
+package com.example.ITSupportDesk.model;
 
 public class Customer {
 
