@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d85e472b-93cc-48fc-b9fa-3d10c70938bb" name="Changes" comment="classes for model package" />
+    <list default="true" id="d85e472b-93cc-48fc-b9fa-3d10c70938bb" name="Changes" comment="classes for model package">
+      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/ITSupportDesk/model/Agent.java" beforeDir="false" afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/ITSupportDesk/model/Agent.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
