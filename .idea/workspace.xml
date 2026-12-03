@@ -4,21 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d85e472b-93cc-48fc-b9fa-3d10c70938bb" name="Changes" comment="creating packages and classes (empty currently)">
-      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/model/RequestStatus.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/AgentRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/InMemorySupportRequestRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/SupportRequestRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/service/AgentService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/service/CustomerService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/service/SupportRequestService.java" afterDir="false" />
+    <list default="true" id="d85e472b-93cc-48fc-b9fa-3d10c70938bb" name="Changes" comment="classes for model package">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/ITSupportDesk/Controller/AgentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/Controller/AgentController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/ITSupportDesk/Controller/CustomerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/Controller/CustomerController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/ITSupportDesk/Controller/SupportRequestController.java" beforeDir="false" afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/Controller/SupportRequestController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/ITSupportDesk/ItSupportDeskApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/ItSupportDeskApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/ITSupportDesk/exception/AgentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/model/Agent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/ITSupportDesk/exception/SupportRequestService.java" beforeDir="false" afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/model/Customer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/Controller/AgentController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/Controller/CustomerController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/Controller/SupportRequestController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/AgentRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/InMemorySupportRequestRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/SupportRequestRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/service/AgentService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/service/CustomerService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/service/SupportRequestService.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,61 +45,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000048760369924" />
-      <entry key="S5" value="1.0134305172602807" />
-      <entry key="S10" value="1.1973772915809728" />
-      <entry key="S30" value="2.2061492335287785" />
-      <entry key="S60" value="2.902399135865096" />
-      <entry key="M2" value="3.517583912870408" />
-      <entry key="M5" value="6.797676973395634" />
-      <entry key="M10" value="15.190945497563085" />
-      <entry key="M15" value="22.525013312279526" />
-      <entry key="M30" value="35.926730913312326" />
-      <entry key="H1" value="46.716797136875684" />
-      <entry key="H2" value="53.679333927869024" />
-      <entry key="H4" value="57.65223303392073" />
-      <entry key="D1" value="61.24767400311033" />
-      <entry key="W1" value="61.891823589624124" />
+      <entry key="MS100" value="1.001177553998125" />
+      <entry key="MS500" value="1.2943003765402552" />
+      <entry key="S2" value="2.7262651246972363" />
+      <entry key="S5" value="4.374321594060479" />
+      <entry key="S10" value="5.436769382073199" />
+      <entry key="S30" value="6.4085588816279" />
+      <entry key="S60" value="6.694746823194143" />
+      <entry key="M2" value="6.8935265470608655" />
+      <entry key="M5" value="8.16578101284399" />
+      <entry key="M10" value="12.286724963201294" />
+      <entry key="M15" value="17.617064903470744" />
+      <entry key="M30" value="32.23801984702359" />
+      <entry key="H1" value="48.68894912406393" />
+      <entry key="H2" value="61.491964817376804" />
+      <entry key="H4" value="69.55437480728727" />
+      <entry key="D1" value="77.31930294935856" />
+      <entry key="W1" value="78.75714653797336" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="9.531141435815149E-137" />
-      <entry key="S5" value="3.905332051065358E-55" />
-      <entry key="S10" value="6.249265597704552E-28" />
-      <entry key="S30" value="8.549544837540606E-10" />
-      <entry key="S60" value="2.9239683854064304E-5" />
-      <entry key="M2" value="0.0054309742406194765" />
-      <entry key="M5" value="0.17203095894657497" />
-      <entry key="M10" value="0.9698448378982311" />
-      <entry key="M15" value="1.947967279222473" />
-      <entry key="M30" value="4.109612228932939" />
-      <entry key="H1" value="6.057708436369104" />
-      <entry key="H2" value="7.377071082124373" />
-      <entry key="H4" value="8.146475785523576" />
-      <entry key="D1" value="8.851518220164493" />
-      <entry key="W1" value="8.978630496100978" />
+      <entry key="MS500" value="1.915901938838693E-250" />
+      <entry key="S2" value="3.720431555204482E-63" />
+      <entry key="S5" value="1.0671791403177945E-25" />
+      <entry key="S10" value="3.2667707914458756E-13" />
+      <entry key="S30" value="6.891401047282375E-5" />
+      <entry key="S60" value="0.008652908821899768" />
+      <entry key="M2" value="0.12361484048144845" />
+      <entry key="M5" value="0.8773679485185146" />
+      <entry key="M10" value="1.9620446143726802" />
+      <entry key="M15" value="2.8759719737017044" />
+      <entry key="M30" value="5.171211514442419" />
+      <entry key="H1" value="7.833703018667967" />
+      <entry key="H2" value="9.980274496939149" />
+      <entry key="H4" value="11.360012802922713" />
+      <entry key="D1" value="12.706475221151411" />
+      <entry key="W1" value="12.957543052421663" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9138314502294005" />
-      <entry key="MS500" value="0.9821395952633915" />
-      <entry key="S2" value="0.9955095380332494" />
-      <entry key="S5" value="1.0116102239129048" />
-      <entry key="S10" value="1.1963209687314902" />
-      <entry key="S30" value="2.2055146148914764" />
-      <entry key="S60" value="2.902010272157823" />
-      <entry key="M2" value="3.522698227007317" />
-      <entry key="M5" value="6.9685291642881335" />
-      <entry key="M10" value="16.157732315606943" />
-      <entry key="M15" value="24.468989325738338" />
-      <entry key="M30" value="40.032223982441074" />
-      <entry key="H1" value="52.77149595396268" />
-      <entry key="H2" value="61.054579180755056" />
-      <entry key="H4" value="65.79770236479185" />
-      <entry key="D1" value="70.0990101989236" />
-      <entry key="W1" value="70.87042771444452" />
+      <entry key="MS100" value="0.9086027259688626" />
+      <entry key="MS500" value="1.270290778690438" />
+      <entry key="S2" value="2.7134832480510376" />
+      <entry key="S5" value="4.364940030962989" />
+      <entry key="S10" value="5.430528050400972" />
+      <entry key="S30" value="6.406048104782204" />
+      <entry key="S60" value="6.7018767258709655" />
+      <entry key="M2" value="7.015092058553364" />
+      <entry key="M5" value="9.038211780117058" />
+      <entry key="M10" value="14.243059630707833" />
+      <entry key="M15" value="20.4873731586508" />
+      <entry key="M30" value="37.40409059361311" />
+      <entry key="H1" value="56.51875809540921" />
+      <entry key="H2" value="71.4697616904714" />
+      <entry key="H4" value="80.91297869582768" />
+      <entry key="D1" value="90.0255157230637" />
+      <entry key="W1" value="91.71465136244116" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -121,7 +117,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.ItSupportDeskApplication.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
@@ -179,6 +175,8 @@
     <MESSAGE value="Starter code for the other calsses (Copied and mmodified from Agent.java)" />
     <MESSAGE value="Code from Spring initializer" />
     <MESSAGE value="creating packages and classes (empty currently)" />
-    <option name="LAST_COMMIT_MESSAGE" value="creating packages and classes (empty currently)" />
+    <MESSAGE value="creating packages and classes (empty currently)(Error with comitting to project )" />
+    <MESSAGE value="classes for model package" />
+    <option name="LAST_COMMIT_MESSAGE" value="classes for model package" />
   </component>
 </project>
