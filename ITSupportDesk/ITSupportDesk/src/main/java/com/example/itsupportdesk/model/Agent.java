@@ -5,7 +5,7 @@ public class Agent {
 
     private Long id;
     private String name;
-    private String email;
+    private String email:
     private boolean available;
 
     public Agent() {
