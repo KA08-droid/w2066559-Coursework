@@ -4,10 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d85e472b-93cc-48fc-b9fa-3d10c70938bb" name="Changes" comment="Exceptions package classes implemtneted">
-      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/rule/AssignmentRule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/rule/RoundRobinAssignment.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/rule/StandardAssignment.java" afterDir="false" />
+    <list default="true" id="d85e472b-93cc-48fc-b9fa-3d10c70938bb" name="Changes" comment="rule package classes implemtneted">
+      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/AI_USAGE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/AgentRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/CrudStore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/CustomerRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/InMemoryAgentRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/InMemoryCustomerRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/InMemoryNoteRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/InMemorySupportRequestRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/NoteRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ITSupportDesk/ITSupportDesk/src/main/java/com/example/itsupportdesk/repository/SupportRequestRepository.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -40,60 +47,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000000000002" />
-      <entry key="S5" value="1.0000006083479265" />
-      <entry key="S10" value="1.0007800112668792" />
-      <entry key="S30" value="1.0998142833778024" />
-      <entry key="S60" value="1.4815788901076468" />
-      <entry key="M2" value="2.504677332057043" />
-      <entry key="M5" value="5.789412193893311" />
-      <entry key="M10" value="11.592609360373093" />
-      <entry key="M15" value="17.445093289428286" />
-      <entry key="M30" value="34.58328308929235" />
-      <entry key="H1" value="61.892498435388" />
-      <entry key="H2" value="91.8171806294157" />
-      <entry key="H4" value="115.33363519670002" />
-      <entry key="D1" value="141.76408721748462" />
-      <entry key="W1" value="147.08731318491576" />
+      <entry key="MS500" value="1.0000127156949792" />
+      <entry key="S2" value="1.08818671864197" />
+      <entry key="S5" value="1.6588980955367347" />
+      <entry key="S10" value="2.3759171664618854" />
+      <entry key="S30" value="3.8596991476123623" />
+      <entry key="S60" value="6.146080191169063" />
+      <entry key="M2" value="9.954748834992413" />
+      <entry key="M5" value="20.13763956147817" />
+      <entry key="M10" value="31.830415192052307" />
+      <entry key="M15" value="39.95980243142036" />
+      <entry key="M30" value="59.18146746797455" />
+      <entry key="H1" value="89.56896811622441" />
+      <entry key="H2" value="126.0483691221529" />
+      <entry key="H4" value="157.02397689353432" />
+      <entry key="D1" value="193.9789254082395" />
+      <entry key="W1" value="201.67281578074312" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.678766013599391E-6" />
-      <entry key="MS500" value="0.07683992920341129" />
-      <entry key="S2" value="0.526498016046412" />
-      <entry key="S5" value="0.7736795436238635" />
-      <entry key="S10" value="0.8816638462391071" />
-      <entry key="S30" value="1.09680094820186" />
-      <entry key="S60" value="1.5918191141810065" />
-      <entry key="M2" value="2.886150761979175" />
-      <entry key="M5" value="5.674660446246434" />
-      <entry key="M10" value="8.660099123375279" />
-      <entry key="M15" value="10.840081428644913" />
-      <entry key="M30" value="15.556366390947714" />
-      <entry key="H1" value="21.670276389186444" />
-      <entry key="H2" value="27.850546947496504" />
-      <entry key="H4" value="32.56169596426701" />
-      <entry key="D1" value="37.77766414115077" />
-      <entry key="W1" value="38.82126181959005" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="2.5644135533802636E-136" />
+      <entry key="S10" value="1.6051532671125882E-68" />
+      <entry key="S30" value="2.885353147869431E-23" />
+      <entry key="S60" value="8.16449437987067E-12" />
+      <entry key="M2" value="6.536372631224629E-6" />
+      <entry key="M5" value="0.03132903339495144" />
+      <entry key="M10" value="0.6434672099910749" />
+      <entry key="M15" value="1.9158797618184582" />
+      <entry key="M30" value="6.539973912293838" />
+      <entry key="H1" value="14.050713447370828" />
+      <entry key="H2" value="22.42594185073972" />
+      <entry key="H4" value="29.21901009411214" />
+      <entry key="D1" value="37.10178873738013" />
+      <entry key="W1" value="38.72127160982816" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.831568588260838E-6" />
-      <entry key="MS500" value="0.08685962734737027" />
-      <entry key="S2" value="0.8373501316496361" />
-      <entry key="S5" value="1.4000025450071119" />
-      <entry key="S10" value="1.6735831549356226" />
-      <entry key="S30" value="2.114963082287307" />
-      <entry key="S60" value="3.018195981914798" />
-      <entry key="M2" value="5.343085952353453" />
-      <entry key="M5" value="11.42693820703182" />
-      <entry key="M10" value="20.224537799095383" />
-      <entry key="M15" value="28.26184940783968" />
-      <entry key="M30" value="50.12328586428087" />
-      <entry key="H1" value="83.55165414350093" />
-      <entry key="H2" value="119.6606958422924" />
-      <entry key="H4" value="147.89125511940372" />
-      <entry key="D1" value="179.5409686087489" />
-      <entry key="W1" value="185.90846022601846" />
+      <entry key="MS100" value="0.9012504626108302" />
+      <entry key="MS500" value="0.9794328376611412" />
+      <entry key="S2" value="1.082668683124977" />
+      <entry key="S5" value="1.655655454949828" />
+      <entry key="S10" value="2.373552338958846" />
+      <entry key="S30" value="3.8584024454222265" />
+      <entry key="S60" value="6.1450577346708855" />
+      <entry key="M2" value="9.95391402904239" />
+      <entry key="M5" value="20.168049216422357" />
+      <entry key="M10" value="32.471218688662454" />
+      <entry key="M15" value="41.87109969461449" />
+      <entry key="M30" value="65.71427868875564" />
+      <entry key="H1" value="103.61231263953968" />
+      <entry key="H2" value="148.46856491797294" />
+      <entry key="H4" value="186.23928616162848" />
+      <entry key="D1" value="231.07993801588717" />
+      <entry key="W1" value="240.39397184834863" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -173,7 +180,8 @@
     <MESSAGE value="classes for model package" />
     <MESSAGE value="model package classes, error with recent commitments so this is an update from the last 5 saves." />
     <MESSAGE value="Exceptions package classes implemtneted" />
-    <option name="LAST_COMMIT_MESSAGE" value="Exceptions package classes implemtneted" />
+    <MESSAGE value="rule package classes implemtneted" />
+    <option name="LAST_COMMIT_MESSAGE" value="rule package classes implemtneted" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
