@@ -1,4 +1,5 @@
 package com.example.ITSupportDesk.repository;
+import com.example.ITSupportDesk.model.Agent;
 
-public class AgentRepository {
+public interface AgentRepository extends CrudStore<Agent, Long> {
 }

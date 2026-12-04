@@ -1,4 +1,7 @@
 package com.example.ITSupportDesk.repository;
 
-public class NoteRepository {
+import com.example.ITSupportDesk.model.Note;
+
+public interface NoteRepository
+        extends CrudStore<Note, Long> {
 }
